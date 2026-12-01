@@ -258,73 +258,50 @@ img {
   overflow: hidden;
 }
 
-/* Feixes direcionais partindo de fora da borda superior esquerda */
-.incoming-ray {
+/* Feixes Volumétricos de Luz vindo de fora do topo da tela */
+.prism-beam {
   position: absolute;
-  transform-origin: 25% 0%;
-  clip-path: polygon(24% 0%, 76% 0%, 100% 100%, 0% 100%);
-  mix-blend-mode: screen;
-  filter: blur(24px);
-  animation: rayEntrance 10s ease-in-out infinite alternate;
-}
-
-.ray-1 {
-  top: -220px;
-  left: -120px;
-  width: 440px;
-  height: 140%;
-  transform: rotate(-32deg);
-  background: linear-gradient(
-    180deg,
-    rgba(56, 189, 248, 0.34) 0%,
-    rgba(37, 99, 235, 0.14) 48%,
-    transparent 90%
-  );
-}
-
-.ray-2 {
-  top: -240px;
-  left: 30px;
+  top: -30%;
   width: 240px;
-  height: 130%;
-  transform: rotate(-29deg);
-  background: linear-gradient(
-    180deg,
-    rgba(255, 255, 255, 0.24) 0%,
-    rgba(245, 158, 11, 0.16) 45%,
-    transparent 88%
-  );
-  animation-delay: -3.5s;
+  height: 170%;
+  transform: rotate(-28deg);
+  mix-blend-mode: screen;
+  filter: blur(22px);
+  animation: beamSweep 9s ease-in-out infinite alternate;
 }
 
-.ray-3 {
-  top: -210px;
-  left: 190px;
-  width: 360px;
-  height: 120%;
-  transform: rotate(-34deg);
-  background: linear-gradient(
-    180deg,
-    rgba(37, 99, 235, 0.24) 0%,
-    rgba(56, 189, 248, 0.08) 50%,
-    transparent 88%
-  );
-  animation-delay: -7s;
+.beam-1 {
+  left: 12%;
+  background: linear-gradient(180deg, rgba(56, 189, 248, 0.28), rgba(37, 99, 235, 0.04) 75%, transparent);
 }
 
-@keyframes rayEntrance {
+.beam-2 {
+  left: 34%;
+  width: 140px;
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.2), rgba(245, 158, 11, 0.08) 70%, transparent);
+  animation-delay: -3s;
+}
+
+.beam-3 {
+  right: 16%;
+  width: 220px;
+  background: linear-gradient(180deg, rgba(245, 158, 11, 0.22), rgba(236, 72, 153, 0.05) 75%, transparent);
+  animation-delay: -6s;
+}
+
+@keyframes beamSweep {
   0% {
-    opacity: 0.78;
-    filter: blur(24px);
+    transform: rotate(-28deg) translateX(-18px);
+    opacity: 0.72;
   }
   100% {
+    transform: rotate(-25deg) translateX(24px);
     opacity: 1;
-    filter: blur(20px);
   }
 }
 
-/* Título limpo sem aberração cromática */
-.hero-title {
+/* Título com mesmo tamanho e peso originais, sem aberração cromática */
+.chromatic-title {
   position: relative;
   font-size: clamp(2.1rem, 4vw, 3.35rem);
   font-weight: 800;
