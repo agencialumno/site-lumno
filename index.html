@@ -1,0 +1,572 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Agência Lumno | Marketing, Sistemas, Automação e Inteligência Artificial</title>
+  <meta name="description" content="A Agência Lumno une marketing de alta performance, desenvolvimento de sistemas, automações e assistentes virtuais com Inteligência Artificial no Rio de Janeiro." />
+  <meta name="theme-color" content="#070B14" />
+
+  <!-- Tipografia Montserrat -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Header -->
+  <header class="header" id="header">
+    <div class="container header-inner">
+      <a href="#home" class="brand" aria-label="Agência Lumno Home">
+        <span class="brand-mark"></span>
+        <span class="brand-text">LUMNO</span>
+      </a>
+
+      <nav class="nav" id="navMenu">
+        <a href="#home">Home</a>
+        <a href="#ecossistema">Soluções & IA</a>
+        <a href="#isa">Assistente ISA</a>
+        <a href="#segmentos">Segmentos</a>
+        <a href="#clientes">Clientes</a>
+        <a href="#instagram">Instagram</a>
+        <a href="#faq">FAQ</a>
+        <a href="#contato" class="nav-mobile-cta">Fale Conosco</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="https://instagram.com/agencialumno" target="_blank" rel="noopener" class="icon-link" aria-label="Instagram Agência Lumno">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <rect x="2" y="2" width="20" height="20" rx="5"></rect>
+            <circle cx="12" cy="12" r="4"></circle>
+            <circle cx="17.5" cy="6.5" r="1"></circle>
+          </svg>
+        </a>
+        <a href="https://wa.me/5521975996032?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Ag%C3%AAncia%20Lumno%20e%20quero%20impulsionar%20meu%20neg%C3%B3cio." target="_blank" rel="noopener" class="btn btn-primary btn-sm">
+          Fale Conosco
+        </a>
+        <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero" id="home">
+    <div class="hero-glow"></div>
+    <div class="container hero-grid">
+      <div class="hero-content">
+        <span class="badge-tag">MARKETING • ENGENHARIA DE SOFTWARE • INTELIGÊNCIA ARTIFICIAL</span>
+        <h1>Visibilidade com propósito, <span class="text-gradient">tecnologia que escala</span> o seu negócio.</h1>
+        <p class="hero-subtitle">
+          Na Lumno, sua empresa adquire mais autoridade, atrai clientes qualificados e automatiza processos com desenvolvimento de sistemas sob medida e assistentes virtuais com IA.
+        </p>
+
+        <div class="hero-cta-group">
+          <a href="https://wa.me/5521975996032?text=Ol%C3%A1!%20Quero%20conversar%20sobre%20um%20projeto%20com%20a%20Ag%C3%AAncia%20Lumno." target="_blank" rel="noopener" class="btn btn-primary">
+            Quero ascender meu negócio agora
+          </a>
+          <button type="button" class="btn btn-outline" id="openAiFromHero">
+            Testar Atendente Virtual IA
+          </button>
+        </div>
+
+        <div class="hero-metrics">
+          <div class="metric-item">
+            <strong>360°</strong>
+            <span>Marketing + Engenharia</span>
+          </div>
+          <div class="metric-divider"></div>
+          <div class="metric-item">
+            <strong>IA 24/7</strong>
+            <span>Atendimento & Automação</span>
+          </div>
+          <div class="metric-divider"></div>
+          <div class="metric-item">
+            <strong>+13 Marcas</strong>
+            <span>Atendidas com resultado</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-card">
+        <div class="hero-card-header">
+          <span class="dot red"></span>
+          <span class="dot yellow"></span>
+          <span class="dot green"></span>
+          <span class="terminal-title">lumno-core // growth + ai</span>
+        </div>
+        <div class="hero-card-body">
+          <div class="stack-pill">
+            <span class="pill-label">01. Aquisição & Marca</span>
+            <p>Tráfego Pago, Social Media, Audiovisual e Identidade Visual orientados a conversão.</p>
+          </div>
+          <div class="stack-pill">
+            <span class="pill-label">02. Sistemas & Automações</span>
+            <p>Aplicações Web/Mobile, integrações de APIs, validação financeira e painéis operacionais.</p>
+          </div>
+          <div class="stack-pill highlight">
+            <span class="pill-label">03. Agentes de IA & Voz</span>
+            <p>Assistentes virtuais inteligentes (Web, WhatsApp e Hardware) treinados na operação do cliente.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pilares -->
+  <section class="pillars">
+    <div class="container">
+      <div class="pillars-grid">
+        <div class="pillar-card">
+          <span class="pillar-num">01</span>
+          <h3>Estratégia Orientada a Dados</h3>
+          <p>Visibilidade não é sorte. Planejamos cada funil, campanha e sistema com foco em retorno mensurável.</p>
+        </div>
+        <div class="pillar-card">
+          <span class="pillar-num">02</span>
+          <h3>Audiovisual & Design de Impacto</h3>
+          <p>Produção de vídeos, motion graphics e identidades visuais que posicionam sua marca no topo do mercado.</p>
+        </div>
+        <div class="pillar-card">
+          <span class="pillar-num">03</span>
+          <h3>Engenharia & Software Próprio</h3>
+          <p>Não ficamos presos a ferramentas engessadas: desenvolvemos sistemas e automações sob medida.</p>
+        </div>
+        <div class="pillar-card">
+          <span class="pillar-num">04</span>
+          <h3>IA Aplicada ao Negócio</h3>
+          <p>Criamos assistentes virtuais e fluxos autônomos que reduzem custos operacionais e aceleram vendas.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Ecossistema de Serviços -->
+  <section class="section" id="ecossistema">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-kicker">ECOSSISTEMA LUMNO</span>
+        <h2>Marketing criativo unido à engenharia de tecnologia</h2>
+        <p>Integramos comunicação, mídia paga, desenvolvimento de sistemas e inteligência artificial para resolver ponta a ponta o crescimento da sua empresa.</p>
+      </div>
+
+      <div class="services-columns">
+        <!-- Coluna Marketing -->
+        <div class="service-group">
+          <div class="group-badge gold">DIVISÃO GROWTH & CRIATIVIDADE</div>
+          <div class="service-list">
+            <article class="service-item">
+              <h3>Gestão de Tráfego Pago</h3>
+              <p>Campanhas de alta performance no Meta Ads e Google Ads focadas em geração de leads qualificados e ROI real.</p>
+            </article>
+            <article class="service-item">
+              <h3>Gestão de Redes Sociais</h3>
+              <p>Posicionamento estratégico, roteirização de Reels, calendário editorial e construção de autoridade digital.</p>
+            </article>
+            <article class="service-item">
+              <h3>Produção Audiovisual & Motion</h3>
+              <p>Captação profissional, vídeos institucionais, comerciais dinâmicos e animações que prendem a atenção.</p>
+            </article>
+            <article class="service-item">
+              <h3>Design Gráfico & Branding</h3>
+              <p>Criação de identidades visuais memoráveis, enxovais de campanha e materiais corporativos de alto padrão.</p>
+            </article>
+            <article class="service-item">
+              <h3>Transmissão e Sonorização de Eventos</h3>
+              <p>Estrutura completa de áudio, vídeo e transmissão ao vivo com estabilidade e qualidade broadcast.</p>
+            </article>
+          </div>
+        </div>
+
+        <!-- Coluna Tecnologia & IA -->
+        <div class="service-group">
+          <div class="group-badge blue">DIVISÃO SISTEMAS, AUTOMAÇÃO & IA</div>
+          <div class="service-list">
+            <article class="service-item">
+              <h3>Assistentes Virtuais com IA</h3>
+              <p>Agentes inteligentes para atendimento automático 24/7 no WhatsApp, site ou dispositivos físicos integrados ao seu negócio.</p>
+            </article>
+            <article class="service-item">
+              <h3>Desenvolvimento de Sistemas & Apps</h3>
+              <p>Plataformas web, aplicativos mobile, portais administrativos e sistemas sob medida com arquitetura rápida e segura.</p>
+            </article>
+            <article class="service-item">
+              <h3>Automações & Integrações de API</h3>
+              <p>Eliminação de tarefas manuais conectando ERPs, WhatsApp Cloud API, emissões fiscais e fluxos financeiros.</p>
+            </article>
+            <article class="service-item">
+              <h3>Sites & Landing Pages de Alta Conversão</h3>
+              <p>Páginas ultrarrápidas, responsivas e otimizadas para SEO e campanhas de tráfego pago.</p>
+            </article>
+            <article class="service-item">
+              <h3>Soluções de Segurança & Validação Digital</h3>
+              <p>Ferramentas inteligentes de verificação documental, antifraude e relatórios automatizados para operações críticas.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Showcase ISA & Inovação -->
+  <section class="section section-dark" id="isa">
+    <div class="container isa-grid">
+      <div class="isa-content">
+        <span class="section-kicker">LABORATÓRIO DE IA LUMNO</span>
+        <h2>Conheça a <span class="text-gold">ISA</span> e nossos Assistentes Virtuais</h2>
+        <p>
+          Não apenas utilizamos ferramentas de inteligência artificial: nós projetamos e construímos assistentes virtuais próprios. A <strong>ISA</strong> nasceu dentro da Lumno unindo modelos avançados de linguagem, voz e automação para atender clientes em tempo real com precisão e baixo custo operacional.
+        </p>
+        <ul class="check-list">
+          <li>Atendimento instantâneo 24 horas por dia, 7 dias por semana</li>
+          <li>Qualificação automática de leads e agendamento comercial</li>
+          <li>Treinamento personalizado com os documentos, regras e catálogo da sua empresa</li>
+          <li>Integração direta com WhatsApp, sites e sistemas internos</li>
+        </ul>
+        <div class="isa-actions">
+          <button type="button" class="btn btn-gold" id="openAiFromIsa">
+            Conversar com o Assistente Agora
+          </button>
+          <a href="https://wa.me/5521975996032?text=Ol%C3%A1!%20Tenho%20interesse%20em%20implantar%20um%20Assistente%20Virtual%20com%20IA%20na%20minha%20empresa." target="_blank" rel="noopener" class="btn btn-outline">
+            Quero uma IA na minha empresa
+          </a>
+        </div>
+      </div>
+
+      <div class="isa-visual">
+        <div class="ai-core-card">
+          <div class="pulse-ring"></div>
+          <div class="ai-avatar">ISA</div>
+          <h3>Arquitetura Conversacional Lumno</h3>
+          <p>Compreensão natural de contexto, respostas em milissegundos e transferência inteligente para sua equipe humana.</p>
+          <div class="ai-tags">
+            <span>WhatsApp & Web</span>
+            <span>Voz & Texto</span>
+            <span>Baixo Custo</span>
+            <span>Alta Escala</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Segmentos -->
+  <section class="section" id="segmentos">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-kicker">ESPECIALIZAÇÃO COM VERSATILIDADE</span>
+        <h2>Atendemos qualquer empresa, com forte tração em setores estratégicos</h2>
+        <p>Adaptamos nossa metodologia de marketing e tecnologia para empresas de qualquer segmento, com experiência comprovada em operações complexas.</p>
+      </div>
+
+      <div class="segments-grid">
+        <div class="segment-card">
+          <span class="segment-icon">🏢</span>
+          <h3>Condomínios & Administradoras</h3>
+          <p>Comunicação institucional, campanhas de captação para administradoras, vídeos explicativos e sistemas de apoio à gestão condominial.</p>
+          <span class="segment-ref">Cases: Jetro Administradora, Hebrom</span>
+        </div>
+
+        <div class="segment-card">
+          <span class="segment-icon">🏗️</span>
+          <h3>Construtoras & Incorporadoras</h3>
+          <p>Lançamentos imobiliários, tráfego pago de alta conversão, produção audiovisual de empreendimentos e qualificação rápida de compradores.</p>
+          <span class="segment-ref">Case: Calper</span>
+        </div>
+
+        <div class="segment-card">
+          <span class="segment-icon">⚡</span>
+          <h3>Tecnologia, Telecom & Fitness</h3>
+          <p>Escala comercial, landing pages ultrarrápidas, automação de atendimento e campanhas orientadas a performance e retenção.</p>
+          <span class="segment-ref">Cases: AltaLink, Kikos, Target, Atrios</span>
+        </div>
+
+        <div class="segment-card">
+          <span class="segment-icon">🚀</span>
+          <h3>Empresas de Todos os Segmentos</h3>
+          <p>Comércio, escritórios jurídicos, saúde, varejo autônomo e serviços: estruturamos um plano sob medida para a realidade do seu negócio.</p>
+          <span class="segment-ref">Cases: Melo Advogados, Easy Market, Arca da Aliança</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Clientes -->
+  <section class="section section-dark" id="clientes">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-kicker">PORTFÓLIO & PARCEIROS</span>
+        <h2>Marcas que já iluminaram conosco</h2>
+        <p>Empresas de diferentes portes e setores que confiam na Lumno para crescer com criatividade e tecnologia.</p>
+      </div>
+
+      <div class="clients-grid">
+        <!-- Novos Clientes em Destaque -->
+        <div class="client-card featured">
+          <span class="client-name">KIKOS</span>
+          <span class="client-sector">Fitness & Equipamentos</span>
+        </div>
+        <div class="client-card featured">
+          <span class="client-name">CALPER</span>
+          <span class="client-sector">Construtora & Incorporadora</span>
+        </div>
+        <div class="client-card featured">
+          <span class="client-name">TARGET</span>
+          <span class="client-sector">Corporativo & Negócios</span>
+        </div>
+        <div class="client-card featured">
+          <span class="client-name">ATRIOS</span>
+          <span class="client-sector">Tecnologia & Soluções</span>
+        </div>
+        <div class="client-card featured">
+          <span class="client-name">ALTALINK</span>
+          <span class="client-sector">Telecom & Internet Fibra</span>
+        </div>
+        <div class="client-card featured">
+          <span class="client-name">ISA</span>
+          <span class="client-sector">Assistente Virtual IA</span>
+        </div>
+
+        <!-- Clientes Consolidados -->
+        <div class="client-card">
+          <span class="client-name">JETRO</span>
+          <span class="client-sector">Administradora de Condomínios</span>
+        </div>
+        <div class="client-card">
+          <span class="client-name">HEBROM</span>
+          <span class="client-sector">Gestão Condominial</span>
+        </div>
+        <div class="client-card">
+          <span class="client-name">EASY MARKET</span>
+          <span class="client-sector">Minimercado Autônomo</span>
+        </div>
+        <div class="client-card">
+          <span class="client-name">MELO ADVOGADOS</span>
+          <span class="client-sector">Serviços Jurídicos</span>
+        </div>
+        <div class="client-card">
+          <span class="client-name">CONTRAINER</span>
+          <span class="client-sector">Engenharia & Estruturas</span>
+        </div>
+        <div class="client-card">
+          <span class="client-name">ARCA DA ALIANÇA</span>
+          <span class="client-sector">Institucional</span>
+        </div>
+        <div class="client-card">
+          <span class="client-name">INTEGRA EXPERIENCE</span>
+          <span class="client-sector">Eventos & Experiências</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Feed Automático do Instagram (6 últimos posts em galeria horizontal) -->
+  <section class="section" id="instagram">
+    <div class="container">
+      <div class="insta-header">
+        <div>
+          <span class="section-kicker">BASTIDORES & CONTEÚDO</span>
+          <h2>Acompanhe @agencialumno no Instagram</h2>
+          <p>Atualizado automaticamente com nossas últimas 6 publicações, cases e bastidores de produção.</p>
+        </div>
+        <div class="insta-controls">
+          <button type="button" class="scroll-btn" id="instaPrev" aria-label="Posts anteriores">←</button>
+          <button type="button" class="scroll-btn" id="instaNext" aria-label="Próximos posts">→</button>
+          <a href="https://instagram.com/agencialumno" target="_blank" rel="noopener" class="btn btn-outline btn-sm">
+            Seguir no Instagram
+          </a>
+        </div>
+      </div>
+
+      <div class="insta-gallery" id="instaGallery" aria-live="polite">
+        <!-- Preenchido automaticamente pelo app.js -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Quem Somos -->
+  <section class="section section-dark" id="sobre">
+    <div class="container about-grid">
+      <div>
+        <span class="section-kicker">QUEM SOMOS</span>
+        <h2>Criatividade humana potencializada por tecnologia</h2>
+        <p>
+          Fundada por <strong>Victor Barros</strong> e <strong>Thiago</strong> no Rio de Janeiro, a Agência Lumno nasceu com o propósito de trazer clareza, direção e luz para empresas que precisam crescer no ambiente digital.
+        </p>
+        <p>
+          Ao unir uma equipe multidisciplinar de marketing, audiovisual e desenvolvimento de sistemas, entregamos soluções completas que vão desde a primeira impressão visual da marca até a automação inteligente do atendimento e da operação.
+        </p>
+      </div>
+      <div class="founders-box">
+        <div class="founder-card">
+          <div class="founder-avatar">VB</div>
+          <div>
+            <h4>Victor Barros</h4>
+            <span>Sócio Cofundador • Estratégia, Sistemas & IA</span>
+          </div>
+        </div>
+        <div class="founder-card">
+          <div class="founder-avatar">TH</div>
+          <div>
+            <h4>Thiago</h4>
+            <span>Sócio Cofundador • Operações & Produção</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq">
+    <div class="container faq-container">
+      <div class="section-head">
+        <span class="section-kicker">PERGUNTAS FREQUENTES</span>
+        <h2>Tire suas dúvidas sobre a Lumno</h2>
+      </div>
+
+      <div class="faq-list">
+        <details class="faq-item" open>
+          <summary>Vocês atendem empresas de qualquer segmento?</summary>
+          <p>Sim. Atendemos empresas de qualquer porte e segmento. Hoje temos forte atuação junto a condomínios e administradoras, construtoras e empresas de tecnologia, mas adaptamos nossa estratégia de marketing e tecnologia à realidade específica de cada cliente.</p>
+        </details>
+        <details class="faq-item">
+          <summary>Posso contratar apenas marketing ou apenas desenvolvimento de sistema/IA?</summary>
+          <p>Com certeza. Você pode contratar frentes isoladas — como gestão de tráfego pago, produção audiovisual, criação de um sistema sob medida ou implantação de um assistente virtual com IA — ou integrar todas as frentes em um plano único.</p>
+        </details>
+        <details class="faq-item">
+          <summary>Como funciona um Assistente Virtual com IA criado pela Lumno?</summary>
+          <p>Desenvolvemos um agente treinado especificamente com os dados, serviços, regras e tom de voz da sua empresa. Ele atende clientes 24h no WhatsApp ou no seu site, tira dúvidas, qualifica oportunidades e encaminha leads prontos para o seu time comercial.</p>
+        </details>
+        <details class="faq-item">
+          <summary>Quanto tempo leva para ver resultados nas campanhas?</summary>
+          <p>Campanhas de tráfego pago (Meta Ads e Google Ads) costumam gerar os primeiros leads e oportunidades já nas primeiras semanas. Projetos de branding, SEO e sistemas próprios consolidam ativos duradouros de médio e longo prazo.</p>
+        </details>
+        <details class="faq-item">
+          <summary>A Lumno oferece suporte e acompanhamento contínuo?</summary>
+          <p>Sim. Todas as nossas entregas contam com monitoramento de métricas, otimização contínua de campanhas e suporte técnico dedicado para sistemas e automações.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA Final & Contato -->
+  <section class="section section-cta" id="contato">
+    <div class="container contact-grid">
+      <div class="contact-info">
+        <span class="section-kicker">VAMOS CONVERSAR</span>
+        <h2>Pronto para iluminar o próximo nível da sua empresa?</h2>
+        <p>Fale diretamente com nossa equipe no WhatsApp ou envie uma mensagem. Vamos entender seu cenário e desenhar a melhor solução em marketing, sistemas ou IA.</p>
+
+        <div class="contact-details">
+          <div class="contact-row">
+            <strong>WhatsApp:</strong>
+            <a href="https://wa.me/5521975996032" target="_blank" rel="noopener">+55 (21) 97599-6032</a>
+          </div>
+          <div class="contact-row">
+            <strong>Telefone:</strong>
+            <a href="tel:+552170390702">(21) 7039-0702</a>
+          </div>
+          <div class="contact-row">
+            <strong>E-mail:</strong>
+            <a href="mailto:atendimento@agencialumno.com.br">atendimento@agencialumno.com.br</a>
+          </div>
+          <div class="contact-row">
+            <strong>Endereço:</strong>
+            <span>Av. Ayrton Senna, 5500, Bloco 3, Sala 315 – Barra da Tijuca, Rio de Janeiro/RJ – CEP 22.775-005</span>
+          </div>
+        </div>
+      </div>
+
+      <form class="contact-form" id="contactForm">
+        <h3>Solicite um diagnóstico</h3>
+        <label>
+          <span>Seu nome</span>
+          <input type="text" name="nome" required placeholder="Ex.: João Silva" />
+        </label>
+        <label>
+          <span>Empresa / Segmento</span>
+          <input type="text" name="empresa" required placeholder="Ex.: Construtora / Condomínio / Tecnologia" />
+        </label>
+        <label>
+          <span>O que você precisa?</span>
+          <select name="servico">
+            <option value="Marketing Digital & Tráfego Pago">Marketing Digital & Tráfego Pago</option>
+            <option value="Assistente Virtual com IA">Assistente Virtual com IA</option>
+            <option value="Desenvolvimento de Sistema / Automação">Desenvolvimento de Sistema / Automação</option>
+            <option value="Produção Audiovisual & Branding">Produção Audiovisual & Branding</option>
+            <option value="Projeto Completo (Marketing + Tecnologia)">Projeto Completo (Marketing + Tecnologia)</option>
+          </select>
+        </label>
+        <label>
+          <span>Resumo do objetivo</span>
+          <textarea name="mensagem" rows="3" placeholder="Conte brevemente o que deseja alcançar..."></textarea>
+        </label>
+        <button type="submit" class="btn btn-primary btn-full">
+          Enviar direto no WhatsApp da Lumno
+        </button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>
+        <span class="brand-text">LUMNO</span>
+        <p class="footer-desc">Agência de Marketing, Tecnologia, Sistemas e Inteligência Artificial no Rio de Janeiro.</p>
+      </div>
+      <div class="footer-links">
+        <a href="#home">Home</a>
+        <a href="#ecossistema">Soluções</a>
+        <a href="#isa">Assistente ISA</a>
+        <a href="#clientes">Clientes</a>
+        <a href="https://instagram.com/agencialumno" target="_blank" rel="noopener">Instagram</a>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>2026 © Lumno Agência de Marketing LTDA – Todos os direitos reservados.</span>
+      <span>Barra da Tijuca – Rio de Janeiro/RJ</span>
+    </div>
+  </footer>
+
+  <!-- Widget Atendente Virtual Automático (Lumno AI) -->
+  <div class="ai-widget" id="aiWidget">
+    <button type="button" class="ai-launcher" id="aiLauncher" aria-label="Abrir Atendente Virtual Lumno">
+      <span class="ai-status-dot"></span>
+      <span>Assistente IA Lumno</span>
+    </button>
+
+    <div class="ai-window" id="aiWindow" hidden>
+      <div class="ai-window-header">
+        <div>
+          <strong>Lumno AI • Atendimento</strong>
+          <span>Online agora • Resposta imediata</span>
+        </div>
+        <button type="button" class="ai-close" id="aiClose" aria-label="Fechar chat">✕</button>
+      </div>
+
+      <div class="ai-messages" id="aiMessages"></div>
+
+      <div class="ai-quick-replies" id="aiQuickReplies"></div>
+
+      <form class="ai-input-bar" id="aiForm">
+        <input type="text" id="aiInput" placeholder="Digite sua dúvida ou escolha acima..." autocomplete="off" />
+        <button type="submit" aria-label="Enviar">➤</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Banner de Cookies -->
+  <div class="cookie-bar" id="cookieBar" hidden>
+    <p>Utilizamos cookies para melhorar sua experiência de navegação em nosso site.</p>
+    <div class="cookie-actions">
+      <button type="button" class="btn btn-primary btn-sm" id="acceptCookies">Aceitar</button>
+      <button type="button" class="btn btn-outline btn-sm" id="declineCookies">Recusar</button>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
