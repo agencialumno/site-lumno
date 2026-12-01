@@ -5,12 +5,16 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Agência Lumno | Marketing, Sistemas, Automação e Inteligência Artificial</title>
   <meta name="description" content="A Agência Lumno une marketing de alta performance, desenvolvimento de sistemas, automações e assistentes virtuais com Inteligência Artificial no Rio de Janeiro." />
-  <meta name="theme-color" content="#070B14" />
+  <meta name="theme-color" content="#060913" />
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="assets/favicon.png" />
+  <link rel="apple-touch-icon" href="assets/favicon.png" />
 
   <!-- Tipografia Montserrat -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
 
   <link rel="stylesheet" href="styles.css" />
 </head>
@@ -19,18 +23,26 @@
   <header class="header" id="header">
     <div class="container header-inner">
       <a href="#home" class="brand" aria-label="Agência Lumno Home">
-        <span class="brand-mark"></span>
-        <span class="brand-text">LUMNO</span>
+        <img
+          src="assets/logo-lumno.png"
+          alt="Agência Lumno"
+          class="brand-logo"
+          onerror="this.style.display='none'; this.nextElementSibling.style.display='inline-flex';"
+        />
+        <span class="brand-fallback" style="display: none;">
+          <span class="brand-mark"></span>
+          <span class="brand-text">LUMNO</span>
+        </span>
       </a>
 
       <nav class="nav" id="navMenu">
         <a href="#home">Home</a>
-        <a href="#ecossistema">Soluções & IA</a>
+        <a href="#ecossistema">Escritório Interativo</a>
         <a href="#isa">Assistente ISA</a>
         <a href="#segmentos">Segmentos</a>
         <a href="#clientes">Clientes</a>
         <a href="#instagram">Instagram</a>
-        <a href="#faq">FAQ</a>
+        <a href="#sobre">Equipe</a>
         <a href="#contato" class="nav-mobile-cta">Fale Conosco</a>
       </nav>
 
@@ -52,50 +64,63 @@
     </div>
   </header>
 
-  <!-- Hero -->
-  <section class="hero" id="home">
-    <div class="hero-glow"></div>
+  <!-- 1. HERO (TEMA ESCURO COM FEIXES DE LUZ, ABERRAÇÃO CROMÁTICA, REFRAÇÃO E FLARES) -->
+  <section class="hero theme-dark" id="home">
+    <!-- Camadas Ópticas de Luz -->
+    <div class="optical-stage" aria-hidden="true">
+      <div class="prism-beam beam-1"></div>
+      <div class="prism-beam beam-2"></div>
+      <div class="prism-beam beam-3"></div>
+      <div class="lens-flare-core"></div>
+      <div class="lens-flare-streak"></div>
+      <div class="refraction-orb orb-cyan"></div>
+      <div class="refraction-orb orb-amber"></div>
+    </div>
+
     <div class="container hero-grid">
       <div class="hero-content">
-        <span class="badge-tag">MARKETING • ENGENHARIA DE SOFTWARE • INTELIGÊNCIA ARTIFICIAL</span>
-        <h1>Visibilidade com propósito, <span class="text-gradient">tecnologia que escala</span> o seu negócio.</h1>
+        <span class="badge-tag prism-border">MARKETING • ENGENHARIA DE SOFTWARE • INTELIGÊNCIA ARTIFICIAL</span>
+        <h1 class="chromatic-title" data-text="Visibilidade com propósito, tecnologia que escala o seu negócio.">
+          Visibilidade com propósito, <span class="text-prism">tecnologia que escala</span> o seu negócio.
+        </h1>
         <p class="hero-subtitle">
           Na Lumno, sua empresa adquire mais autoridade, atrai clientes qualificados e automatiza processos com desenvolvimento de sistemas sob medida e assistentes virtuais com IA.
         </p>
 
         <div class="hero-cta-group">
-          <a href="https://wa.me/5521975996032?text=Ol%C3%A1!%20Quero%20conversar%20sobre%20um%20projeto%20com%20a%20Ag%C3%AAncia%20Lumno." target="_blank" rel="noopener" class="btn btn-primary">
+          <a href="https://wa.me/5521975996032?text=Ol%C3%A1!%20Quero%20conversar%20sobre%20um%20projeto%20com%20a%20Ag%C3%AAncia%20Lumno." target="_blank" rel="noopener" class="btn btn-primary btn-glow">
             Quero ascender meu negócio agora
           </a>
-          <button type="button" class="btn btn-outline" id="openAiFromHero">
-            Testar Atendente Virtual IA
-          </button>
+          <a href="#ecossistema" class="btn btn-glass">
+            Explorar nosso escritório
+          </a>
         </div>
 
         <div class="hero-metrics">
           <div class="metric-item">
-            <strong>360°</strong>
+            <strong class="chromatic-hover">360°</strong>
             <span>Marketing + Engenharia</span>
           </div>
           <div class="metric-divider"></div>
           <div class="metric-item">
-            <strong>IA 24/7</strong>
+            <strong class="chromatic-hover">IA 24/7</strong>
             <span>Atendimento & Automação</span>
           </div>
           <div class="metric-divider"></div>
           <div class="metric-item">
-            <strong>+13 Marcas</strong>
+            <strong class="chromatic-hover">+13 Marcas</strong>
             <span>Atendidas com resultado</span>
           </div>
         </div>
       </div>
 
-      <div class="hero-card">
+      <div class="hero-prism-card refraction-card">
+        <div class="reflection-sheen"></div>
         <div class="hero-card-header">
           <span class="dot red"></span>
           <span class="dot yellow"></span>
           <span class="dot green"></span>
-          <span class="terminal-title">lumno-core // growth + ai</span>
+          <span class="terminal-title">lumno-optics // growth + ai</span>
         </div>
         <div class="hero-card-body">
           <div class="stack-pill">
@@ -104,197 +129,396 @@
           </div>
           <div class="stack-pill">
             <span class="pill-label">02. Sistemas & Automações</span>
-            <p>Aplicações Web/Mobile, integrações de APIs, validação financeira e painéis operacionais.</p>
+            <p>Aplicações Web/Mobile, integrações de APIs e painéis operacionais sob medida.</p>
           </div>
           <div class="stack-pill highlight">
-            <span class="pill-label">03. Agentes de IA & Voz</span>
-            <p>Assistentes virtuais inteligentes (Web, WhatsApp e Hardware) treinados na operação do cliente.</p>
+            <span class="pill-label">03. Agentes de IA</span>
+            <p>Assistentes virtuais inteligentes treinados na operação e atendimento do cliente.</p>
           </div>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- Pilares -->
-  <section class="pillars">
-    <div class="container">
-      <div class="pillars-grid">
-        <div class="pillar-card">
-          <span class="pillar-num">01</span>
-          <h3>Estratégia Orientada a Dados</h3>
-          <p>Visibilidade não é sorte. Planejamos cada funil, campanha e sistema com foco em retorno mensurável.</p>
-        </div>
-        <div class="pillar-card">
-          <span class="pillar-num">02</span>
-          <h3>Audiovisual & Design de Impacto</h3>
-          <p>Produção de vídeos, motion graphics e identidades visuais que posicionam sua marca no topo do mercado.</p>
-        </div>
-        <div class="pillar-card">
-          <span class="pillar-num">03</span>
-          <h3>Engenharia & Software Próprio</h3>
-          <p>Não ficamos presos a ferramentas engessadas: desenvolvemos sistemas e automações sob medida.</p>
-        </div>
-        <div class="pillar-card">
-          <span class="pillar-num">04</span>
-          <h3>IA Aplicada ao Negócio</h3>
-          <p>Criamos assistentes virtuais e fluxos autônomos que reduzem custos operacionais e aceleram vendas.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Ecossistema de Serviços -->
-  <section class="section" id="ecossistema">
+  <!-- 2. ECOSSISTEMA INTERATIVO ESTILO HABBO (TEMA CLARO DE ALTO CONTRASTE) -->
+  <section class="section theme-light" id="ecossistema">
     <div class="container">
       <div class="section-head">
-        <span class="section-kicker">ECOSSISTEMA LUMNO</span>
+        <span class="section-kicker">ECOSSISTEMA INTERATIVO LUMNO</span>
         <h2>Marketing criativo unido à engenharia de tecnologia</h2>
-        <p>Integramos comunicação, mídia paga, desenvolvimento de sistemas e inteligência artificial para resolver ponta a ponta o crescimento da sua empresa.</p>
+        <p>Clique nos avatares trabalhando em nosso escritório virtual para descobrir o que cada setor está construindo agora.</p>
       </div>
 
-      <div class="services-columns">
-        <!-- Coluna Marketing -->
-        <div class="service-group">
-          <div class="group-badge gold">DIVISÃO GROWTH & CRIATIVIDADE</div>
-          <div class="service-list">
-            <article class="service-item">
-              <h3>Gestão de Tráfego Pago</h3>
-              <p>Campanhas de alta performance no Meta Ads e Google Ads focadas em geração de leads qualificados e ROI real.</p>
-            </article>
-            <article class="service-item">
-              <h3>Gestão de Redes Sociais</h3>
-              <p>Posicionamento estratégico, roteirização de Reels, calendário editorial e construção de autoridade digital.</p>
-            </article>
-            <article class="service-item">
-              <h3>Produção Audiovisual & Motion</h3>
-              <p>Captação profissional, vídeos institucionais, comerciais dinâmicos e animações que prendem a atenção.</p>
-            </article>
-            <article class="service-item">
-              <h3>Design Gráfico & Branding</h3>
-              <p>Criação de identidades visuais memoráveis, enxovais de campanha e materiais corporativos de alto padrão.</p>
-            </article>
-            <article class="service-item">
-              <h3>Transmissão e Sonorização de Eventos</h3>
-              <p>Estrutura completa de áudio, vídeo e transmissão ao vivo com estabilidade e qualidade broadcast.</p>
-            </article>
+      <div class="habbo-wrapper">
+        <!-- Palco Isométrico Estilo Habbo -->
+        <div class="habbo-stage" id="habboStage">
+          <div class="habbo-hud-top">
+            <span class="habbo-room-badge">● LUMNO HQ — ESTÚDIO & LAB</span>
+            <span class="habbo-hint">Clique em um personagem para interagir</span>
           </div>
+
+          <!-- Balão de Fala Dinâmico Estilo Habbo -->
+          <div class="habbo-bubble" id="habboBubble" role="status" aria-live="polite">
+            <div class="habbo-bubble-avatar" id="bubbleTag">IA</div>
+            <div class="habbo-bubble-text">
+              <strong id="bubbleSpeaker">Agentes de IA</strong>
+              <p id="bubbleSpeech">Estou treinando um assistente virtual 24/7 para responder clientes em segundos e qualificar leads automaticamente!</p>
+            </div>
+          </div>
+
+          <!-- Sala Isométrica SVG -->
+          <svg class="habbo-svg" viewBox="0 0 860 470" aria-label="Escritório isométrico interativo da Agência Lumno">
+            <defs>
+              <linearGradient id="wallLeft" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0%" stop-color="#1e293b" />
+                <stop offset="100%" stop-color="#0f172a" />
+              </linearGradient>
+              <linearGradient id="wallRight" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0%" stop-color="#172554" />
+                <stop offset="100%" stop-color="#0f172a" />
+              </linearGradient>
+              <linearGradient id="floorGrad" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0%" stop-color="#e2e8f0" />
+                <stop offset="100%" stop-color="#cbd5e1" />
+              </linearGradient>
+              <linearGradient id="prismWindow" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.7" />
+                <stop offset="50%" stop-color="#ffffff" stop-opacity="0.9" />
+                <stop offset="100%" stop-color="#f59e0b" stop-opacity="0.7" />
+              </linearGradient>
+              <filter id="softShadow" x="-20%" y="-20%" width="140%" height="140%">
+                <feDropShadow dx="0" dy="6" stdDeviation="4" flood-color="#0f172a" flood-opacity="0.22" />
+              </filter>
+            </defs>
+
+            <!-- Paredes Isométricas -->
+            <polygon points="70,265 430,95 430,22 70,192" fill="url(#wallLeft)" />
+            <polygon points="430,95 790,265 790,192 430,22" fill="url(#wallRight)" />
+
+            <!-- Janelas com Refração de Luz -->
+            <polygon points="155,168 255,121 255,165 155,212" fill="url(#prismWindow)" opacity="0.85" />
+            <polygon points="605,121 705,168 705,212 605,165" fill="url(#prismWindow)" opacity="0.85" />
+
+            <!-- Piso Isométrico (Losango) -->
+            <polygon points="430,95 790,265 430,435 70,265" fill="url(#floorGrad)" stroke="#94a3b8" stroke-width="2" />
+            <!-- Borda 3D do Piso -->
+            <polygon points="70,265 430,435 430,452 70,282" fill="#64748b" />
+            <polygon points="790,265 430,435 430,452 790,282" fill="#475569" />
+
+            <!-- Grade Isométrica do Piso -->
+            <g stroke="#94a3b8" stroke-width="1" opacity="0.45">
+              <line x1="160" y1="222.5" x2="520" y2="392.5" />
+              <line x1="250" y1="180" x2="610" y2="350" />
+              <line x1="340" y1="137.5" x2="700" y2="307.5" />
+              <line x1="700" y1="222.5" x2="340" y2="392.5" />
+              <line x1="610" y1="180" x2="250" y2="350" />
+              <line x1="520" y1="137.5" x2="160" y2="307.5" />
+            </g>
+
+            <!-- Divisória Central de Vidro & Prisma Lumno -->
+            <line x1="430" y1="125" x2="430" y2="395" stroke="#38bdf8" stroke-width="2" stroke-dasharray="6 6" opacity="0.75" />
+            <g transform="translate(430, 248)" filter="url(#softShadow)">
+              <polygon points="0,-24 20,-10 0,4 -20,-10" fill="#f59e0b" />
+              <polygon points="-20,-10 0,4 0,24 -20,10" fill="#2563eb" />
+              <polygon points="20,-10 0,4 0,24 20,10" fill="#38bdf8" />
+            </g>
+
+            <!-- Placas dos Setores no Chão -->
+            <text x="235" y="135" fill="#1e293b" font-size="11" font-weight="800" letter-spacing="1">ALA CRIATIVA & GROWTH</text>
+            <text x="485" y="135" fill="#1e293b" font-size="11" font-weight="800" letter-spacing="1">ALA SISTEMAS & IA</text>
+
+            <!-- AVATAR 1: TRÁFEGO PAGO -->
+            <g class="habbo-avatar-node" data-sector="trafego" transform="translate(310, 185)" tabindex="0" role="button" aria-label="Avatar de Tráfego Pago">
+              <ellipse cx="0" cy="24" rx="34" ry="16" class="avatar-ring" />
+              <!-- Mesa Isométrica -->
+              <polygon points="0,4 32,19 0,34 -32,19" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5" />
+              <polygon points="-32,19 0,34 0,42 -32,27" fill="#94a3b8" />
+              <polygon points="32,19 0,34 0,42 32,27" fill="#64748b" />
+              <!-- Monitor -->
+              <polygon points="-10,2 10,11 10,22 -10,13" fill="#0f172a" />
+              <polygon points="-8,4 8,12 8,20 -8,12" fill="#38bdf8" />
+              <!-- Personagem -->
+              <rect x="-8" y="-22" width="16" height="20" rx="5" fill="#2563eb" />
+              <circle cx="0" cy="-31" r="10" fill="#fcd34d" />
+              <path d="M-10,-33 Q0,-44 10,-33" fill="#1e293b" />
+              <!-- Indicador -->
+              <g class="avatar-pin" transform="translate(0, -54)">
+                <rect x="-34" y="-11" width="68" height="20" rx="10" fill="#0f172a" />
+                <text x="0" y="3" text-anchor="middle" fill="#38bdf8" font-size="10" font-weight="700">Tráfego</text>
+              </g>
+            </g>
+
+            <!-- AVATAR 2: SOCIAL MEDIA -->
+            <g class="habbo-avatar-node" data-sector="social" transform="translate(195, 255)" tabindex="0" role="button" aria-label="Avatar de Social Media">
+              <ellipse cx="0" cy="24" rx="34" ry="16" class="avatar-ring" />
+              <polygon points="0,4 32,19 0,34 -32,19" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5" />
+              <polygon points="-32,19 0,34 0,42 -32,27" fill="#94a3b8" />
+              <polygon points="32,19 0,34 0,42 32,27" fill="#64748b" />
+              <polygon points="-10,2 10,11 10,22 -10,13" fill="#0f172a" />
+              <polygon points="-8,4 8,12 8,20 -8,12" fill="#f59e0b" />
+              <rect x="-8" y="-22" width="16" height="20" rx="5" fill="#d97706" />
+              <circle cx="0" cy="-31" r="10" fill="#fed7aa" />
+              <path d="M-10,-32 Q0,-45 10,-32" fill="#7c2d12" />
+              <g class="avatar-pin" transform="translate(0, -54)">
+                <rect x="-38" y="-11" width="76" height="20" rx="10" fill="#0f172a" />
+                <text x="0" y="3" text-anchor="middle" fill="#fbbf24" font-size="10" font-weight="700">Social Media</text>
+              </g>
+            </g>
+
+            <!-- AVATAR 3: AUDIOVISUAL & MOTION -->
+            <g class="habbo-avatar-node" data-sector="audiovisual" transform="translate(315, 330)" tabindex="0" role="button" aria-label="Avatar de Audiovisual e Motion">
+              <ellipse cx="0" cy="24" rx="34" ry="16" class="avatar-ring" />
+              <polygon points="0,4 32,19 0,34 -32,19" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5" />
+              <polygon points="-32,19 0,34 0,42 -32,27" fill="#94a3b8" />
+              <polygon points="32,19 0,34 0,42 32,27" fill="#64748b" />
+              <polygon points="-10,2 10,11 10,22 -10,13" fill="#0f172a" />
+              <polygon points="-8,4 8,12 8,20 -8,12" fill="#a855f7" />
+              <rect x="-8" y="-22" width="16" height="20" rx="5" fill="#7e22ce" />
+              <circle cx="0" cy="-31" r="10" fill="#fde68a" />
+              <path d="M-10,-33 Q0,-44 10,-33" fill="#0f172a" />
+              <g class="avatar-pin" transform="translate(0, -54)">
+                <rect x="-38" y="-11" width="76" height="20" rx="10" fill="#0f172a" />
+                <text x="0" y="3" text-anchor="middle" fill="#e879f9" font-size="10" font-weight="700">Audiovisual</text>
+              </g>
+            </g>
+
+            <!-- AVATAR 4: DESIGN & BRANDING -->
+            <g class="habbo-avatar-node" data-sector="design" transform="translate(545, 185)" tabindex="0" role="button" aria-label="Avatar de Design e Branding">
+              <ellipse cx="0" cy="24" rx="34" ry="16" class="avatar-ring" />
+              <polygon points="0,4 32,19 0,34 -32,19" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5" />
+              <polygon points="-32,19 0,34 0,42 -32,27" fill="#94a3b8" />
+              <polygon points="32,19 0,34 0,42 32,27" fill="#64748b" />
+              <polygon points="-10,11 10,2 10,13 -10,22" fill="#0f172a" />
+              <polygon points="-8,12 8,4 8,12 -8,20" fill="#ec4899" />
+              <rect x="-8" y="-22" width="16" height="20" rx="5" fill="#db2777" />
+              <circle cx="0" cy="-31" r="10" fill="#fed7aa" />
+              <path d="M-10,-33 Q0,-44 10,-33" fill="#1e293b" />
+              <g class="avatar-pin" transform="translate(0, -54)">
+                <rect x="-32" y="-11" width="64" height="20" rx="10" fill="#0f172a" />
+                <text x="0" y="3" text-anchor="middle" fill="#f472b6" font-size="10" font-weight="700">Design</text>
+              </g>
+            </g>
+
+            <!-- AVATAR 5: SISTEMAS & AUTOMAÇÃO -->
+            <g class="habbo-avatar-node" data-sector="sistemas" transform="translate(660, 255)" tabindex="0" role="button" aria-label="Avatar de Sistemas e Automação">
+              <ellipse cx="0" cy="24" rx="34" ry="16" class="avatar-ring" />
+              <polygon points="0,4 32,19 0,34 -32,19" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5" />
+              <polygon points="-32,19 0,34 0,42 -32,27" fill="#94a3b8" />
+              <polygon points="32,19 0,34 0,42 32,27" fill="#64748b" />
+              <polygon points="-10,11 10,2 10,13 -10,22" fill="#0f172a" />
+              <polygon points="-8,12 8,4 8,12 -8,20" fill="#10b981" />
+              <rect x="-8" y="-22" width="16" height="20" rx="5" fill="#059669" />
+              <circle cx="0" cy="-31" r="10" fill="#fde68a" />
+              <path d="M-10,-33 Q0,-44 10,-33" fill="#0f172a" />
+              <g class="avatar-pin" transform="translate(0, -54)">
+                <rect x="-34" y="-11" width="68" height="20" rx="10" fill="#0f172a" />
+                <text x="0" y="3" text-anchor="middle" fill="#34d399" font-size="10" font-weight="700">Sistemas</text>
+              </g>
+            </g>
+
+            <!-- AVATAR 6: AGENTES DE IA (ATIVO INICIAL) -->
+            <g class="habbo-avatar-node active" data-sector="ia" transform="translate(540, 330)" tabindex="0" role="button" aria-label="Avatar de Inteligência Artificial">
+              <ellipse cx="0" cy="24" rx="34" ry="16" class="avatar-ring" />
+              <polygon points="0,4 32,19 0,34 -32,19" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5" />
+              <polygon points="-32,19 0,34 0,42 -32,27" fill="#94a3b8" />
+              <polygon points="32,19 0,34 0,42 32,27" fill="#64748b" />
+              <polygon points="-10,11 10,2 10,13 -10,22" fill="#0f172a" />
+              <polygon points="-8,12 8,4 8,12 -8,20" fill="#38bdf8" />
+              <rect x="-8" y="-22" width="16" height="20" rx="5" fill="#0284c7" />
+              <circle cx="0" cy="-31" r="10" fill="#fed7aa" />
+              <path d="M-10,-33 Q0,-44 10,-33" fill="#1e293b" />
+              <g class="avatar-pin" transform="translate(0, -54)">
+                <rect x="-38" y="-11" width="76" height="20" rx="10" fill="#0f172a" />
+                <text x="0" y="3" text-anchor="middle" fill="#38bdf8" font-size="10" font-weight="700">Agentes IA</text>
+              </g>
+            </g>
+          </svg>
         </div>
 
-        <!-- Coluna Tecnologia & IA -->
-        <div class="service-group">
-          <div class="group-badge blue">DIVISÃO SISTEMAS, AUTOMAÇÃO & IA</div>
-          <div class="service-list">
-            <article class="service-item">
-              <h3>Assistentes Virtuais com IA</h3>
-              <p>Agentes inteligentes para atendimento automático 24/7 no WhatsApp, site ou dispositivos físicos integrados ao seu negócio.</p>
-            </article>
-            <article class="service-item">
-              <h3>Desenvolvimento de Sistemas & Apps</h3>
-              <p>Plataformas web, aplicativos mobile, portais administrativos e sistemas sob medida com arquitetura rápida e segura.</p>
-            </article>
-            <article class="service-item">
-              <h3>Automações & Integrações de API</h3>
-              <p>Eliminação de tarefas manuais conectando ERPs, WhatsApp Cloud API, emissões fiscais e fluxos financeiros.</p>
-            </article>
-            <article class="service-item">
-              <h3>Sites & Landing Pages de Alta Conversão</h3>
-              <p>Páginas ultrarrápidas, responsivas e otimizadas para SEO e campanhas de tráfego pago.</p>
-            </article>
-            <article class="service-item">
-              <h3>Soluções de Segurança & Validação Digital</h3>
-              <p>Ferramentas inteligentes de verificação documental, antifraude e relatórios automatizados para operações críticas.</p>
-            </article>
+        <!-- Painel de Detalhes do Setor Selecionado -->
+        <aside class="habbo-inspector" id="habboInspector">
+          <div class="inspector-header">
+            <span class="inspector-division" id="inspectorDivision">DIVISÃO SISTEMAS & IA</span>
+            <h3 id="inspectorTitle">Assistentes Virtuais com IA</h3>
           </div>
-        </div>
+          <p id="inspectorDesc">
+            Desenvolvemos agentes inteligentes para atendimento automático 24/7 no WhatsApp, site ou operações físicas, treinados com as regras do seu negócio.
+          </p>
+          <div class="inspector-chips" id="inspectorChips">
+            <span>Atendimento 24/7</span>
+            <span>Qualificação de Leads</span>
+            <span>Baixo Custo Operacional</span>
+          </div>
+
+          <div class="inspector-selector-label">Ou selecione um setor diretamente:</div>
+          <div class="sector-pills" id="sectorPills">
+            <button type="button" class="sector-pill" data-sector="trafego">Tráfego Pago</button>
+            <button type="button" class="sector-pill" data-sector="social">Social Media</button>
+            <button type="button" class="sector-pill" data-sector="audiovisual">Audiovisual</button>
+            <button type="button" class="sector-pill" data-sector="design">Design & Branding</button>
+            <button type="button" class="sector-pill" data-sector="sistemas">Sistemas & Automação</button>
+            <button type="button" class="sector-pill active" data-sector="ia">Agentes de IA</button>
+          </div>
+        </aside>
       </div>
     </div>
   </section>
 
-  <!-- Showcase ISA & Inovação -->
-  <section class="section section-dark" id="isa">
-    <div class="container isa-grid">
-      <div class="isa-content">
-        <span class="section-kicker">LABORATÓRIO DE IA LUMNO</span>
-        <h2>Conheça a <span class="text-gold">ISA</span> e nossos Assistentes Virtuais</h2>
+  <!-- 3. SEÇÃO ISA COMPACTA COM VÍDEO E LOGO (TEMA ESCURO) -->
+  <section class="section section-compact theme-dark" id="isa">
+    <div class="container isa-compact-grid">
+      <div class="isa-compact-info">
+        <div class="isa-brand-row">
+          <img
+            src="assets/isa/logo-isa.png"
+            alt="Logo Assistente Virtual ISA"
+            class="isa-logo-img"
+            onerror="this.style.display='none'; this.nextElementSibling.style.display='inline-flex';"
+          />
+          <span class="isa-logo-fallback" style="display: none;">ISA</span>
+          <span class="section-kicker">CASE DE INTELIGÊNCIA ARTIFICIAL</span>
+        </div>
+
+        <h2>Assistente Virtual <span class="text-gold">ISA</span> para Mercadinho</h2>
         <p>
-          Não apenas utilizamos ferramentas de inteligência artificial: nós projetamos e construímos assistentes virtuais próprios. A <strong>ISA</strong> nasceu dentro da Lumno unindo modelos avançados de linguagem, voz e automação para atender clientes em tempo real com precisão e baixo custo operacional.
+          Desenvolvemos a <strong>ISA</strong>, uma assistente virtual criada sob medida para a operação de um mercadinho autônomo, facilitando o dia a dia dos <strong>gestores</strong> e dos <strong>condôminos</strong> com atendimento rápido, prático e inteligente. Assista ao vídeo para ver como funciona na prática.
         </p>
-        <ul class="check-list">
-          <li>Atendimento instantâneo 24 horas por dia, 7 dias por semana</li>
-          <li>Qualificação automática de leads e agendamento comercial</li>
-          <li>Treinamento personalizado com os documentos, regras e catálogo da sua empresa</li>
-          <li>Integração direta com WhatsApp, sites e sistemas internos</li>
-        </ul>
+
         <div class="isa-actions">
-          <button type="button" class="btn btn-gold" id="openAiFromIsa">
-            Conversar com o Assistente Agora
-          </button>
-          <a href="https://wa.me/5521975996032?text=Ol%C3%A1!%20Tenho%20interesse%20em%20implantar%20um%20Assistente%20Virtual%20com%20IA%20na%20minha%20empresa." target="_blank" rel="noopener" class="btn btn-outline">
-            Quero uma IA na minha empresa
+          <a
+            href="https://wa.me/5521975996032?text=Ol%C3%A1!%20Vi%20o%20projeto%20da%20ISA%20no%20site%20e%20quero%20uma%20IA%20na%20minha%20empresa."
+            target="_blank"
+            rel="noopener"
+            class="btn btn-gold btn-glow-gold"
+          >
+            Eu quero uma IA na minha empresa
           </a>
         </div>
       </div>
 
-      <div class="isa-visual">
-        <div class="ai-core-card">
-          <div class="pulse-ring"></div>
-          <div class="ai-avatar">ISA</div>
-          <h3>Arquitetura Conversacional Lumno</h3>
-          <p>Compreensão natural de contexto, respostas em milissegundos e transferência inteligente para sua equipe humana.</p>
-          <div class="ai-tags">
-            <span>WhatsApp & Web</span>
-            <span>Voz & Texto</span>
-            <span>Baixo Custo</span>
-            <span>Alta Escala</span>
+      <div class="isa-video-box refraction-card">
+        <video
+          controls
+          playsinline
+          preload="metadata"
+          poster="assets/isa/logo-isa.png"
+          class="isa-video-player"
+        >
+          <source src="assets/isa/video-isa.mp4" type="video/mp4" />
+          Seu navegador não suporta a reprodução de vídeo HTML5.
+        </video>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. SEGMENTOS EM ALTA PERFORMANCE (TEMA CLARO, ÍCONES SVG PRÓPRIOS + LOGOS DOS CLIENTES) -->
+  <section class="section theme-light" id="segmentos">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-kicker">ESPECIALIZAÇÃO COM VERSATILIDADE</span>
+        <h2>Atendemos qualquer empresa, com forte tração em setores estratégicos</h2>
+        <p>Adaptamos nossa estratégia de marketing e tecnologia para empresas de qualquer segmento, com experiência comprovada em operações exigentes.</p>
+      </div>
+
+      <div class="segments-grid">
+        <!-- Segmento 1 -->
+        <div class="segment-card">
+          <div class="segment-svg-badge">
+            <svg width="28" height="28" viewBox="0 0 28 28" fill="none">
+              <path d="M5 24V7L14 3L23 7V24H5Z" stroke="url(#segGrad1)" stroke-width="2" stroke-linejoin="round" />
+              <path d="M10 10H12M16 10H18M10 15H12M16 15H18M12 24V19H16V24" stroke="url(#segGrad1)" stroke-width="2" stroke-linecap="round" />
+              <defs>
+                <linearGradient id="segGrad1" x1="5" y1="3" x2="23" y2="24" gradientUnits="userSpaceOnUse">
+                  <stop stop-color="#2563EB" />
+                  <stop offset="1" stop-color="#F59E0B" />
+                </linearGradient>
+              </defs>
+            </svg>
+          </div>
+          <h3>Condomínios & Administradoras</h3>
+          <p>Comunicação institucional, campanhas de captação para administradoras, vídeos explicativos e soluções digitais de apoio à gestão condominial.</p>
+          <div class="segment-logos">
+            <img src="assets/clientes/jetro.png" alt="Jetro Administradora" onerror="this.outerHTML='<span class=\'mini-logo-tag\'>JETRO</span>'" />
+            <img src="assets/clientes/hebrom.png" alt="Hebrom" onerror="this.outerHTML='<span class=\'mini-logo-tag\'>HEBROM</span>'" />
+          </div>
+        </div>
+
+        <!-- Segmento 2 -->
+        <div class="segment-card">
+          <div class="segment-svg-badge">
+            <svg width="28" height="28" viewBox="0 0 28 28" fill="none">
+              <path d="M4 23H24M7 23V9L15 5V23M15 12L21 15V23" stroke="url(#segGrad2)" stroke-width="2" stroke-linejoin="round" />
+              <path d="M10 11H12M10 15H12" stroke="url(#segGrad2)" stroke-width="2" stroke-linecap="round" />
+              <defs>
+                <linearGradient id="segGrad2" x1="4" y1="5" x2="24" y2="23" gradientUnits="userSpaceOnUse">
+                  <stop stop-color="#2563EB" />
+                  <stop offset="1" stop-color="#F59E0B" />
+                </linearGradient>
+              </defs>
+            </svg>
+          </div>
+          <h3>Construtoras & Incorporadoras</h3>
+          <p>Lançamentos imobiliários, tráfego pago de alta conversão, produção audiovisual de empreendimentos e qualificação rápida de compradores.</p>
+          <div class="segment-logos">
+            <img src="assets/clientes/calper.png" alt="Calper" onerror="this.outerHTML='<span class=\'mini-logo-tag\'>CALPER</span>'" />
+            <img src="assets/clientes/contrainer.png" alt="Contrainer" onerror="this.outerHTML='<span class=\'mini-logo-tag\'>CONTRAINER</span>'" />
+          </div>
+        </div>
+
+        <!-- Segmento 3 -->
+        <div class="segment-card">
+          <div class="segment-svg-badge">
+            <svg width="28" height="28" viewBox="0 0 28 28" fill="none">
+              <polygon points="14,3 24,9 24,19 14,25 4,19 4,9" stroke="url(#segGrad3)" stroke-width="2" stroke-linejoin="round" />
+              <circle cx="14" cy="14" r="3.5" stroke="url(#segGrad3)" stroke-width="2" />
+              <path d="M14 3V10.5M24 9L17 12.5M4 9L11 12.5" stroke="url(#segGrad3)" stroke-width="1.8" />
+              <defs>
+                <linearGradient id="segGrad3" x1="4" y1="3" x2="24" y2="25" gradientUnits="userSpaceOnUse">
+                  <stop stop-color="#2563EB" />
+                  <stop offset="1" stop-color="#F59E0B" />
+                </linearGradient>
+              </defs>
+            </svg>
+          </div>
+          <h3>Tecnologia, Telecom & Fitness</h3>
+          <p>Escala comercial, landing pages ultrarrápidas, automação de atendimento e campanhas orientadas a performance e retenção.</p>
+          <div class="segment-logos">
+            <img src="assets/clientes/altalink.png" alt="AltaLink" onerror="this.outerHTML='<span class=\'mini-logo-tag\'>ALTALINK</span>'" />
+            <img src="assets/clientes/kikos.png" alt="Kikos" onerror="this.outerHTML='<span class=\'mini-logo-tag\'>KIKOS</span>'" />
+            <img src="assets/clientes/target.png" alt="Target" onerror="this.outerHTML='<span class=\'mini-logo-tag\'>TARGET</span>'" />
+            <img src="assets/clientes/atrios.png" alt="Atrios" onerror="this.outerHTML='<span class=\'mini-logo-tag\'>ATRIOS</span>'" />
+          </div>
+        </div>
+
+        <!-- Segmento 4 -->
+        <div class="segment-card">
+          <div class="segment-svg-badge">
+            <svg width="28" height="28" viewBox="0 0 28 28" fill="none">
+              <circle cx="14" cy="14" r="10" stroke="url(#segGrad4)" stroke-width="2" />
+              <polygon points="14,8 17,14 14,20 11,14" stroke="url(#segGrad4)" stroke-width="2" stroke-linejoin="round" />
+              <defs>
+                <linearGradient id="segGrad4" x1="4" y1="4" x2="24" y2="24" gradientUnits="userSpaceOnUse">
+                  <stop stop-color="#2563EB" />
+                  <stop offset="1" stop-color="#F59E0B" />
+                </linearGradient>
+              </defs>
+            </svg>
+          </div>
+          <h3>Empresas de Todos os Segmentos</h3>
+          <p>Escritórios jurídicos, varejo autônomo, eventos e serviços: estruturamos um plano sob medida para a realidade do seu negócio.</p>
+          <div class="segment-logos">
+            <img src="assets/clientes/melo-advogados.png" alt="Melo Advogados" onerror="this.outerHTML='<span class=\'mini-logo-tag\'>MELO ADVOGADOS</span>'" />
+            <img src="assets/clientes/easy-market.png" alt="Easy Market" onerror="this.outerHTML='<span class=\'mini-logo-tag\'>EASY MARKET</span>'" />
+            <img src="assets/clientes/arca-da-alianca.png" alt="Arca da Aliança" onerror="this.outerHTML='<span class=\'mini-logo-tag\'>ARCA DA ALIANÇA</span>'" />
+            <img src="assets/clientes/integra-experience.png" alt="Integra Experience" onerror="this.outerHTML='<span class=\'mini-logo-tag\'>INTEGRA</span>'" />
           </div>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- Segmentos -->
-  <section class="section" id="segmentos">
-    <div class="container">
-      <div class="section-head">
-        <span class="section-kicker">ESPECIALIZAÇÃO COM VERSATILIDADE</span>
-        <h2>Atendemos qualquer empresa, com forte tração em setores estratégicos</h2>
-        <p>Adaptamos nossa metodologia de marketing e tecnologia para empresas de qualquer segmento, com experiência comprovada em operações complexas.</p>
-      </div>
-
-      <div class="segments-grid">
-        <div class="segment-card">
-          <span class="segment-icon">🏢</span>
-          <h3>Condomínios & Administradoras</h3>
-          <p>Comunicação institucional, campanhas de captação para administradoras, vídeos explicativos e sistemas de apoio à gestão condominial.</p>
-          <span class="segment-ref">Cases: Jetro Administradora, Hebrom</span>
-        </div>
-
-        <div class="segment-card">
-          <span class="segment-icon">🏗️</span>
-          <h3>Construtoras & Incorporadoras</h3>
-          <p>Lançamentos imobiliários, tráfego pago de alta conversão, produção audiovisual de empreendimentos e qualificação rápida de compradores.</p>
-          <span class="segment-ref">Case: Calper</span>
-        </div>
-
-        <div class="segment-card">
-          <span class="segment-icon">⚡</span>
-          <h3>Tecnologia, Telecom & Fitness</h3>
-          <p>Escala comercial, landing pages ultrarrápidas, automação de atendimento e campanhas orientadas a performance e retenção.</p>
-          <span class="segment-ref">Cases: AltaLink, Kikos, Target, Atrios</span>
-        </div>
-
-        <div class="segment-card">
-          <span class="segment-icon">🚀</span>
-          <h3>Empresas de Todos os Segmentos</h3>
-          <p>Comércio, escritórios jurídicos, saúde, varejo autônomo e serviços: estruturamos um plano sob medida para a realidade do seu negócio.</p>
-          <span class="segment-ref">Cases: Melo Advogados, Easy Market, Arca da Aliança</span>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Clientes -->
-  <section class="section section-dark" id="clientes">
+  <!-- 5. CLIENTES COM LOGOS (TEMA ESCURO) -->
+  <section class="section theme-dark" id="clientes">
     <div class="container">
       <div class="section-head">
         <span class="section-kicker">PORTFÓLIO & PARCEIROS</span>
@@ -303,123 +527,145 @@
       </div>
 
       <div class="clients-grid">
-        <!-- Novos Clientes em Destaque -->
-        <div class="client-card featured">
-          <span class="client-name">KIKOS</span>
-          <span class="client-sector">Fitness & Equipamentos</span>
+        <div class="client-logo-card refraction-card">
+          <img src="assets/clientes/kikos.png" alt="Kikos" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';" />
+          <span class="client-fallback-name" style="display: none;">KIKOS</span>
         </div>
-        <div class="client-card featured">
-          <span class="client-name">CALPER</span>
-          <span class="client-sector">Construtora & Incorporadora</span>
+        <div class="client-logo-card refraction-card">
+          <img src="assets/clientes/calper.png" alt="Calper" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';" />
+          <span class="client-fallback-name" style="display: none;">CALPER</span>
         </div>
-        <div class="client-card featured">
-          <span class="client-name">TARGET</span>
-          <span class="client-sector">Corporativo & Negócios</span>
+        <div class="client-logo-card refraction-card">
+          <img src="assets/clientes/target.png" alt="Target" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';" />
+          <span class="client-fallback-name" style="display: none;">TARGET</span>
         </div>
-        <div class="client-card featured">
-          <span class="client-name">ATRIOS</span>
-          <span class="client-sector">Tecnologia & Soluções</span>
+        <div class="client-logo-card refraction-card">
+          <img src="assets/clientes/atrios.png" alt="Atrios" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';" />
+          <span class="client-fallback-name" style="display: none;">ATRIOS</span>
         </div>
-        <div class="client-card featured">
-          <span class="client-name">ALTALINK</span>
-          <span class="client-sector">Telecom & Internet Fibra</span>
+        <div class="client-logo-card refraction-card">
+          <img src="assets/clientes/altalink.png" alt="AltaLink" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';" />
+          <span class="client-fallback-name" style="display: none;">ALTALINK</span>
         </div>
-        <div class="client-card featured">
-          <span class="client-name">ISA</span>
-          <span class="client-sector">Assistente Virtual IA</span>
+        <div class="client-logo-card refraction-card">
+          <img src="assets/clientes/isa.png" alt="ISA" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';" />
+          <span class="client-fallback-name" style="display: none;">ISA</span>
         </div>
-
-        <!-- Clientes Consolidados -->
-        <div class="client-card">
-          <span class="client-name">JETRO</span>
-          <span class="client-sector">Administradora de Condomínios</span>
+        <div class="client-logo-card refraction-card">
+          <img src="assets/clientes/jetro.png" alt="Jetro Administradora" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';" />
+          <span class="client-fallback-name" style="display: none;">JETRO</span>
         </div>
-        <div class="client-card">
-          <span class="client-name">HEBROM</span>
-          <span class="client-sector">Gestão Condominial</span>
+        <div class="client-logo-card refraction-card">
+          <img src="assets/clientes/hebrom.png" alt="Hebrom" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';" />
+          <span class="client-fallback-name" style="display: none;">HEBROM</span>
         </div>
-        <div class="client-card">
-          <span class="client-name">EASY MARKET</span>
-          <span class="client-sector">Minimercado Autônomo</span>
+        <div class="client-logo-card refraction-card">
+          <img src="assets/clientes/easy-market.png" alt="Easy Market" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';" />
+          <span class="client-fallback-name" style="display: none;">EASY MARKET</span>
         </div>
-        <div class="client-card">
-          <span class="client-name">MELO ADVOGADOS</span>
-          <span class="client-sector">Serviços Jurídicos</span>
+        <div class="client-logo-card refraction-card">
+          <img src="assets/clientes/melo-advogados.png" alt="Melo Advogados" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';" />
+          <span class="client-fallback-name" style="display: none;">MELO ADVOGADOS</span>
         </div>
-        <div class="client-card">
-          <span class="client-name">CONTRAINER</span>
-          <span class="client-sector">Engenharia & Estruturas</span>
+        <div class="client-logo-card refraction-card">
+          <img src="assets/clientes/contrainer.png" alt="Contrainer" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';" />
+          <span class="client-fallback-name" style="display: none;">CONTRAINER</span>
         </div>
-        <div class="client-card">
-          <span class="client-name">ARCA DA ALIANÇA</span>
-          <span class="client-sector">Institucional</span>
+        <div class="client-logo-card refraction-card">
+          <img src="assets/clientes/arca-da-alianca.png" alt="Arca da Aliança" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';" />
+          <span class="client-fallback-name" style="display: none;">ARCA DA ALIANÇA</span>
         </div>
-        <div class="client-card">
-          <span class="client-name">INTEGRA EXPERIENCE</span>
-          <span class="client-sector">Eventos & Experiências</span>
+        <div class="client-logo-card refraction-card">
+          <img src="assets/clientes/integra-experience.png" alt="Integra Experience" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';" />
+          <span class="client-fallback-name" style="display: none;">INTEGRA EXPERIENCE</span>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- Feed Automático do Instagram (6 últimos posts em galeria horizontal) -->
-  <section class="section" id="instagram">
+  <!-- 6. GALERIA INSTAGRAM COM ROLAGEM AUTOMÁTICA (TEMA CLARO) -->
+  <section class="section theme-light" id="instagram">
     <div class="container">
       <div class="insta-header">
         <div>
           <span class="section-kicker">BASTIDORES & CONTEÚDO</span>
           <h2>Acompanhe @agencialumno no Instagram</h2>
-          <p>Atualizado automaticamente com nossas últimas 6 publicações, cases e bastidores de produção.</p>
+          <p>Destaques, bastidores de produção e novidades em tecnologia e marketing passando automaticamente.</p>
         </div>
         <div class="insta-controls">
-          <button type="button" class="scroll-btn" id="instaPrev" aria-label="Posts anteriores">←</button>
-          <button type="button" class="scroll-btn" id="instaNext" aria-label="Próximos posts">→</button>
-          <a href="https://instagram.com/agencialumno" target="_blank" rel="noopener" class="btn btn-outline btn-sm">
+          <button type="button" class="scroll-btn" id="instaPrev" aria-label="Post anterior">←</button>
+          <button type="button" class="scroll-btn" id="instaNext" aria-label="Próximo post">→</button>
+          <a href="https://instagram.com/agencialumno" target="_blank" rel="noopener" class="btn btn-dark-outline btn-sm">
             Seguir no Instagram
           </a>
         </div>
       </div>
 
       <div class="insta-gallery" id="instaGallery" aria-live="polite">
-        <!-- Preenchido automaticamente pelo app.js -->
+        <!-- Preenchido e animado automaticamente pelo app.js -->
       </div>
     </div>
   </section>
 
-  <!-- Quem Somos -->
-  <section class="section section-dark" id="sobre">
+  <!-- 7. QUEM SOMOS / EQUIPE COM FOTOS (TEMA ESCURO) -->
+  <section class="section theme-dark" id="sobre">
     <div class="container about-grid">
       <div>
         <span class="section-kicker">QUEM SOMOS</span>
         <h2>Criatividade humana potencializada por tecnologia</h2>
         <p>
-          Fundada por <strong>Victor Barros</strong> e <strong>Thiago</strong> no Rio de Janeiro, a Agência Lumno nasceu com o propósito de trazer clareza, direção e luz para empresas que precisam crescer no ambiente digital.
+          No Rio de Janeiro, a Agência Lumno nasceu com o propósito de trazer clareza, direção e luz para empresas que precisam crescer no ambiente digital.
         </p>
         <p>
           Ao unir uma equipe multidisciplinar de marketing, audiovisual e desenvolvimento de sistemas, entregamos soluções completas que vão desde a primeira impressão visual da marca até a automação inteligente do atendimento e da operação.
         </p>
       </div>
-      <div class="founders-box">
-        <div class="founder-card">
-          <div class="founder-avatar">VB</div>
-          <div>
-            <h4>Victor Barros</h4>
-            <span>Sócio Cofundador • Estratégia, Sistemas & IA</span>
+
+      <div class="team-grid">
+        <div class="team-card refraction-card">
+          <div class="team-photo-wrap">
+            <img
+              src="assets/equipe/victor-barros.jpg"
+              alt="Victor Barros"
+              onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+            />
+            <div class="team-avatar-fallback" style="display: none;">VB</div>
           </div>
+          <h4>Victor Barros</h4>
+          <span>Estratégia, Sistemas & IA</span>
         </div>
-        <div class="founder-card">
-          <div class="founder-avatar">TH</div>
-          <div>
-            <h4>Thiago</h4>
-            <span>Sócio Cofundador • Operações & Produção</span>
+
+        <div class="team-card refraction-card">
+          <div class="team-photo-wrap">
+            <img
+              src="assets/equipe/thiago-morais.jpg"
+              alt="Thiago Morais"
+              onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+            />
+            <div class="team-avatar-fallback" style="display: none;">TM</div>
           </div>
+          <h4>Thiago Morais</h4>
+          <span>Operações & Produção</span>
+        </div>
+
+        <div class="team-card refraction-card">
+          <div class="team-photo-wrap">
+            <img
+              src="assets/equipe/lucas-ouverney.jpg"
+              alt="Lucas Ouverney"
+              onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+            />
+            <div class="team-avatar-fallback" style="display: none;">LO</div>
+          </div>
+          <h4>Lucas Ouverney</h4>
+          <span>Programador • Desenvolvimento</span>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- FAQ -->
-  <section class="section" id="faq">
+  <!-- 8. FAQ (TEMA CLARO) -->
+  <section class="section theme-light" id="faq">
     <div class="container faq-container">
       <div class="section-head">
         <span class="section-kicker">PERGUNTAS FREQUENTES</span>
@@ -443,16 +689,12 @@
           <summary>Quanto tempo leva para ver resultados nas campanhas?</summary>
           <p>Campanhas de tráfego pago (Meta Ads e Google Ads) costumam gerar os primeiros leads e oportunidades já nas primeiras semanas. Projetos de branding, SEO e sistemas próprios consolidam ativos duradouros de médio e longo prazo.</p>
         </details>
-        <details class="faq-item">
-          <summary>A Lumno oferece suporte e acompanhamento contínuo?</summary>
-          <p>Sim. Todas as nossas entregas contam com monitoramento de métricas, otimização contínua de campanhas e suporte técnico dedicado para sistemas e automações.</p>
-        </details>
       </div>
     </div>
   </section>
 
-  <!-- CTA Final & Contato -->
-  <section class="section section-cta" id="contato">
+  <!-- 9. CONTATO & FOOTER (TEMA ESCURO) -->
+  <section class="section section-cta theme-dark" id="contato">
     <div class="container contact-grid">
       <div class="contact-info">
         <span class="section-kicker">VAMOS CONVERSAR</span>
@@ -479,7 +721,7 @@
         </div>
       </div>
 
-      <form class="contact-form" id="contactForm">
+      <form class="contact-form refraction-card" id="contactForm">
         <h3>Solicite um diagnóstico</h3>
         <label>
           <span>Seu nome</span>
@@ -503,7 +745,7 @@
           <span>Resumo do objetivo</span>
           <textarea name="mensagem" rows="3" placeholder="Conte brevemente o que deseja alcançar..."></textarea>
         </label>
-        <button type="submit" class="btn btn-primary btn-full">
+        <button type="submit" class="btn btn-primary btn-full btn-glow">
           Enviar direto no WhatsApp da Lumno
         </button>
       </form>
@@ -514,15 +756,21 @@
   <footer class="footer">
     <div class="container footer-inner">
       <div>
-        <span class="brand-text">LUMNO</span>
+        <img
+          src="assets/logo-lumno.png"
+          alt="Agência Lumno"
+          class="brand-logo footer-logo"
+          onerror="this.style.display='none'; this.nextElementSibling.style.display='inline-block';"
+        />
+        <span class="brand-text" style="display: none;">LUMNO</span>
         <p class="footer-desc">Agência de Marketing, Tecnologia, Sistemas e Inteligência Artificial no Rio de Janeiro.</p>
       </div>
       <div class="footer-links">
         <a href="#home">Home</a>
-        <a href="#ecossistema">Soluções</a>
+        <a href="#ecossistema">Escritório Interativo</a>
         <a href="#isa">Assistente ISA</a>
         <a href="#clientes">Clientes</a>
-        <a href="https://instagram.com/agencialumno" target="_blank" rel="noopener">Instagram</a>
+        <a href="#sobre">Equipe</a>
       </div>
     </div>
     <div class="container footer-bottom">
@@ -531,24 +779,23 @@
     </div>
   </footer>
 
-  <!-- Widget Atendente Virtual Automático (Lumno AI) -->
+  <!-- Widget Atendente Virtual Automático da Agência -->
   <div class="ai-widget" id="aiWidget">
-    <button type="button" class="ai-launcher" id="aiLauncher" aria-label="Abrir Atendente Virtual Lumno">
+    <button type="button" class="ai-launcher" id="aiLauncher" aria-label="Abrir Atendimento Virtual Lumno">
       <span class="ai-status-dot"></span>
-      <span>Assistente IA Lumno</span>
+      <span>Atendimento Lumno</span>
     </button>
 
     <div class="ai-window" id="aiWindow" hidden>
       <div class="ai-window-header">
         <div>
-          <strong>Lumno AI • Atendimento</strong>
-          <span>Online agora • Resposta imediata</span>
+          <strong>Lumno • Atendimento Online</strong>
+          <span>Resposta imediata</span>
         </div>
         <button type="button" class="ai-close" id="aiClose" aria-label="Fechar chat">✕</button>
       </div>
 
       <div class="ai-messages" id="aiMessages"></div>
-
       <div class="ai-quick-replies" id="aiQuickReplies"></div>
 
       <form class="ai-input-bar" id="aiForm">
@@ -563,7 +810,7 @@
     <p>Utilizamos cookies para melhorar sua experiência de navegação em nosso site.</p>
     <div class="cookie-actions">
       <button type="button" class="btn btn-primary btn-sm" id="acceptCookies">Aceitar</button>
-      <button type="button" class="btn btn-outline btn-sm" id="declineCookies">Recusar</button>
+      <button type="button" class="btn btn-glass btn-sm" id="declineCookies">Recusar</button>
     </div>
   </div>
 

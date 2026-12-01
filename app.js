@@ -4,8 +4,7 @@
 const LUMNO_CONFIG = {
   whatsappNumber: '5521975996032',
   instagramHandle: 'agencialumno',
-  // Cole aqui a URL JSON gratuita gerada pelo Behold.so para atualizar os 6 últimos posts automaticamente:
-  // Exemplo: 'https://feeds.behold.so/SEU_ID_AQUI'
+  // Quando criar a conta e vincular o Behold.so, cole a URL JSON abaixo:
   instagramFeedUrl: '',
   // Opcional: Endpoint gratuito (Cloudflare Worker / seu_atendente_ai) para respostas livres com Gemini API
   aiApiEndpoint: ''
@@ -39,24 +38,135 @@ document.getElementById('declineCookies')?.addEventListener('click', () => {
 });
 
 // ============================================================
-// 2. GALERIA HORIZONTAL DO INSTAGRAM (6 ÚLTIMOS POSTS)
+// 2. ESCRITÓRIO INTERATIVO ESTILO HABBO (ECOSSISTEMA LUMNO)
+// ============================================================
+const OFFICE_SECTORS = {
+  trafego: {
+    tag: 'ADS',
+    speaker: 'Especialista em Tráfego Pago',
+    speech: 'Estou otimizando campanhas no Meta Ads e Google Ads para atrair leads prontos para comprar e maximizar o ROI!',
+    division: 'DIVISÃO GROWTH & CRIATIVIDADE',
+    title: 'Gestão de Tráfego Pago',
+    desc: 'Planejamento, segmentação e otimização diária de anúncios focados em geração de oportunidades qualificadas e retorno mensurável.',
+    chips: ['Meta Ads & Google Ads', 'Funis de Conversão', 'Otimização de ROI']
+  },
+  social: {
+    tag: 'SM',
+    speaker: 'Estrategista de Social Media',
+    speech: 'Estou roteirizando Reels e estruturando o calendário editorial para transformar seguidores em autoridade de marca!',
+    division: 'DIVISÃO GROWTH & CRIATIVIDADE',
+    title: 'Gestão de Redes Sociais',
+    desc: 'Posicionamento estratégico, roteirização de vídeos curtos e construção de presença digital consistente para sua empresa.',
+    chips: ['Roteiros de Reels', 'Calendário Editorial', 'Autoridade Digital']
+  },
+  audiovisual: {
+    tag: 'AV',
+    speaker: 'Diretor de Audiovisual & Motion',
+    speech: 'Estou finalizando a edição e o motion design de um vídeo comercial para prender a atenção nos primeiros 3 segundos!',
+    division: 'DIVISÃO GROWTH & CRIATIVIDADE',
+    title: 'Produção Audiovisual & Motion',
+    desc: 'Captação profissional, vídeos institucionais, comerciais dinâmicos e animações que elevam o valor percebido da marca.',
+    chips: ['Vídeos Comerciais', 'Motion Graphics', 'Eventos & Transmissão']
+  },
+  design: {
+    tag: 'UI',
+    speaker: 'Designer & Brand Strategist',
+    speech: 'Estou refinando a identidade visual e os criativos de alta conversão para que sua marca seja lembrada de imediato!',
+    division: 'DIVISÃO GROWTH & CRIATIVIDADE',
+    title: 'Design Gráfico & Branding',
+    desc: 'Criação de identidades visuais memoráveis, enxovais de campanha e interfaces modernas alinhadas ao posicionamento do negócio.',
+    chips: ['Identidade Visual', 'Criativos de Performance', 'Design de Interface']
+  },
+  sistemas: {
+    tag: 'DEV',
+    speaker: 'Engenheiro de Software',
+    speech: 'Estou integrando APIs e construindo um sistema web sob medida para eliminar planilhas manuais e acelerar a operação!',
+    division: 'DIVISÃO SISTEMAS & IA',
+    title: 'Desenvolvimento de Sistemas & Automação',
+    desc: 'Aplicações web, apps mobile, portais administrativos, sites ultrarrápidos e integrações automatizadas entre ferramentas.',
+    chips: ['Sistemas Web & Apps', 'Integrações de API', 'Sites de Alta Conversão']
+  },
+  ia: {
+    tag: 'IA',
+    speaker: 'Arquiteto de Agentes de IA',
+    speech: 'Estou treinando um assistente virtual 24/7 para responder clientes em segundos e qualificar leads automaticamente!',
+    division: 'DIVISÃO SISTEMAS & IA',
+    title: 'Assistentes Virtuais com IA',
+    desc: 'Desenvolvemos agentes inteligentes para atendimento automático 24/7 no WhatsApp, site ou operações físicas, treinados com as regras do seu negócio.',
+    chips: ['Atendimento 24/7', 'Qualificação de Leads', 'Baixo Custo Operacional']
+  }
+};
+
+function selectOfficeSector(sectorKey) {
+  const data = OFFICE_SECTORS[sectorKey];
+  if (!data) return;
+
+  // Atualiza avatares no SVG
+  document.querySelectorAll('.habbo-avatar-node').forEach((node) => {
+    node.classList.toggle('active', node.dataset.sector === sectorKey);
+  });
+
+  // Atualiza botões de atalho
+  document.querySelectorAll('.sector-pill').forEach((pill) => {
+    pill.classList.toggle('active', pill.dataset.sector === sectorKey);
+  });
+
+  // Atualiza balão de fala estilo Habbo com animação
+  const bubble = document.getElementById('habboBubble');
+  if (bubble) {
+    bubble.style.animation = 'none';
+    void bubble.offsetWidth;
+    bubble.style.animation = 'bubblePop 0.25s ease';
+  }
+
+  document.getElementById('bubbleTag').textContent = data.tag;
+  document.getElementById('bubbleSpeaker').textContent = data.speaker;
+  document.getElementById('bubbleSpeech').textContent = data.speech;
+
+  // Atualiza inspetor lateral
+  document.getElementById('inspectorDivision').textContent = data.division;
+  document.getElementById('inspectorTitle').textContent = data.title;
+  document.getElementById('inspectorDesc').textContent = data.desc;
+
+  const chipsEl = document.getElementById('inspectorChips');
+  if (chipsEl) {
+    chipsEl.innerHTML = data.chips.map((c) => `<span>${c}</span>`).join('');
+  }
+}
+
+document.querySelectorAll('.habbo-avatar-node').forEach((node) => {
+  node.addEventListener('click', () => selectOfficeSector(node.dataset.sector));
+  node.addEventListener('keydown', (e) => {
+    if (e.key === 'Enter' || e.key === ' ') {
+      e.preventDefault();
+      selectOfficeSector(node.dataset.sector);
+    }
+  });
+});
+
+document.querySelectorAll('.sector-pill').forEach((pill) => {
+  pill.addEventListener('click', () => selectOfficeSector(pill.dataset.sector));
+});
+
+// ============================================================
+// 3. GALERIA HORIZONTAL DO INSTAGRAM COM ROLAGEM AUTOMÁTICA
 // ============================================================
 const fallbackPosts = [
   {
     mediaUrl: 'https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=600&q=80',
-    caption: 'Inteligência Artificial aplicada ao atendimento comercial 24/7 com a arquitetura ISA.',
+    caption: 'Inteligência Artificial aplicada ao atendimento comercial 24/7 para escalar sua operação.',
     permalink: 'https://instagram.com/agencialumno',
     tag: 'IA & Automação'
   },
   {
     mediaUrl: 'https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=600&q=80',
-    caption: 'Estratégia de tráfego pago e funis de conversão para escalar vendas com previsibilidade.',
+    caption: 'Estratégia de tráfego pago e funis de conversão para gerar demanda com previsibilidade.',
     permalink: 'https://instagram.com/agencialumno',
     tag: 'Tráfego Pago'
   },
   {
     mediaUrl: 'https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=600&q=80',
-    caption: 'Desenvolvimento de sistemas web, automações fiscais e soluções sob medida para empresas.',
+    caption: 'Desenvolvimento de sistemas web, automações e soluções sob medida para empresas.',
     permalink: 'https://instagram.com/agencialumno',
     tag: 'Sistemas'
   },
@@ -79,6 +189,9 @@ const fallbackPosts = [
     tag: 'Bastidores'
   }
 ];
+
+let instaAutoScrollTimer = null;
+let isInstaPaused = false;
 
 async function loadInstagramFeed() {
   const gallery = document.getElementById('instaGallery');
@@ -106,8 +219,10 @@ async function loadInstagramFeed() {
     }
   }
 
-  gallery.innerHTML = posts
-    .slice(0, 6)
+  // Duplica os itens para garantir rolagem automática contínua e fluida
+  const renderList = [...posts.slice(0, 6), ...posts.slice(0, 6)];
+
+  gallery.innerHTML = renderList
     .map(
       (post) => `
       <a href="${post.permalink}" target="_blank" rel="noopener" class="insta-post">
@@ -120,18 +235,39 @@ async function loadInstagramFeed() {
     `
     )
     .join('');
+
+  startInstaAutoScroll(gallery);
+}
+
+function startInstaAutoScroll(gallery) {
+  if (instaAutoScrollTimer) clearInterval(instaAutoScrollTimer);
+
+  gallery.addEventListener('mouseenter', () => { isInstaPaused = true; });
+  gallery.addEventListener('mouseleave', () => { isInstaPaused = false; });
+  gallery.addEventListener('touchstart', () => { isInstaPaused = true; }, { passive: true });
+  gallery.addEventListener('touchend', () => { isInstaPaused = false; });
+
+  instaAutoScrollTimer = setInterval(() => {
+    if (isInstaPaused) return;
+    const halfScroll = gallery.scrollWidth / 2;
+    if (gallery.scrollLeft >= halfScroll - 10) {
+      gallery.scrollTo({ left: 0, behavior: 'auto' });
+    } else {
+      gallery.scrollBy({ left: 260, behavior: 'smooth' });
+    }
+  }, 2800);
 }
 
 document.getElementById('instaPrev')?.addEventListener('click', () => {
-  document.getElementById('instaGallery')?.scrollBy({ left: -320, behavior: 'smooth' });
+  document.getElementById('instaGallery')?.scrollBy({ left: -280, behavior: 'smooth' });
 });
 
 document.getElementById('instaNext')?.addEventListener('click', () => {
-  document.getElementById('instaGallery')?.scrollBy({ left: 320, behavior: 'smooth' });
+  document.getElementById('instaGallery')?.scrollBy({ left: 280, behavior: 'smooth' });
 });
 
 // ============================================================
-// 3. FORMULÁRIO DE DIAGNÓSTICO -> WHATSAPP
+// 4. FORMULÁRIO DE DIAGNÓSTICO -> WHATSAPP
 // ============================================================
 document.getElementById('contactForm')?.addEventListener('submit', (e) => {
   e.preventDefault();
@@ -155,7 +291,7 @@ document.getElementById('contactForm')?.addEventListener('submit', (e) => {
 });
 
 // ============================================================
-// 4. ATENDENTE VIRTUAL INTELIGENTE (CUSTO ZERO / HÍBRIDO)
+// 5. ATENDENTE VIRTUAL DA AGÊNCIA LUMNO
 // ============================================================
 const aiLauncher = document.getElementById('aiLauncher');
 const aiWindow = document.getElementById('aiWindow');
@@ -177,7 +313,7 @@ function openChat() {
   aiLauncher.style.display = 'none';
   if (aiMessages.children.length === 0) {
     botReply(
-      'Olá! Sou o assistente virtual da Agência Lumno. Como posso impulsionar sua empresa hoje?',
+      'Olá! Bem-vindo à Agência Lumno. Como podemos impulsionar sua empresa hoje?',
       ['Marketing & Tráfego', 'Assistente Virtual IA', 'Sistemas & Automação', 'Falar com Consultor']
     );
   }
@@ -190,8 +326,6 @@ function closeChat() {
 }
 
 aiLauncher?.addEventListener('click', openChat);
-document.getElementById('openAiFromHero')?.addEventListener('click', openChat);
-document.getElementById('openAiFromIsa')?.addEventListener('click', openChat);
 aiClose?.addEventListener('click', closeChat);
 
 function appendMessage(text, sender = 'bot') {
@@ -226,7 +360,6 @@ async function handleUserMessage(rawText) {
   appendMessage(text, 'user');
   setQuickReplies([]);
 
-  // Se houver endpoint externo de IA configurado (Cloudflare Worker / Gemini), consulta ele primeiro
   if (LUMNO_CONFIG.aiApiEndpoint) {
     try {
       const res = await fetch(LUMNO_CONFIG.aiApiEndpoint, {
@@ -242,15 +375,14 @@ async function handleUserMessage(rawText) {
         }
       }
     } catch (e) {
-      // Continua para o fluxo local caso offline
+      // Fallback local
     }
   }
 
-  // Motor local de qualificação e respostas instantâneas (Custo R$ 0)
   const lower = text.toLowerCase();
 
   if (lower.includes('whatsapp') || lower.includes('consultor')) {
-    const resumo = `Olá! Vim pelo Assistente IA do site da Lumno.\n*Área:* ${chatState.area || 'Geral'}\n*Segmento:* ${chatState.segmento || 'Não informado'}\n*Nome:* ${chatState.nome || 'Visitante'}`;
+    const resumo = `Olá! Vim pelo atendimento do site da Lumno.\n*Área:* ${chatState.area || 'Geral'}\n*Segmento:* ${chatState.segmento || 'Não informado'}\n*Nome:* ${chatState.nome || 'Visitante'}`;
     botReply('Perfeito! Clique abaixo para abrir o WhatsApp com os dados já preenchidos para nossa equipe:', []);
     const linkBtn = document.createElement('a');
     linkBtn.href = `https://wa.me/${LUMNO_CONFIG.whatsappNumber}?text=${encodeURIComponent(resumo)}`;
@@ -277,7 +409,7 @@ async function handleUserMessage(rawText) {
   if (chatState.step === 'segmento') {
     chatState.segmento = text;
     chatState.step = 'nome';
-    botReply('Anotado! Já atendemos operações parecidas com resultados sólidos. Qual é o seu nome e o nome da sua empresa?');
+    botReply('Anotado! Qual é o seu nome e o nome da sua empresa?');
     return;
   }
 
@@ -285,7 +417,7 @@ async function handleUserMessage(rawText) {
     chatState.nome = text;
     chatState.step = 'concluido';
     botReply(
-      `Prazer, ${text}! Já estruturei seu briefing sobre ${chatState.area} para o setor de ${chatState.segmento}. Quer enviar agora para o WhatsApp do Victor e da equipe Lumno?`,
+      `Prazer, ${text}! Já estruturei seu briefing sobre ${chatState.area} para o setor de ${chatState.segmento}. Quer enviar agora para o WhatsApp da equipe Lumno?`,
       ['Enviar resumo no WhatsApp', 'Reiniciar atendimento']
     );
     return;
