@@ -689,10 +689,17 @@ img {
 
 .habbo-avatar-node {
   cursor: pointer;
+}
+
+.habbo-avatar-node > rect,
+.habbo-avatar-node > circle,
+.habbo-avatar-node > path {
   transition: transform 0.2s ease;
 }
 
-.habbo-avatar-node:hover {
+.habbo-avatar-node:hover > rect,
+.habbo-avatar-node:hover > circle,
+.habbo-avatar-node:hover > path {
   transform: translateY(-4px);
 }
 
