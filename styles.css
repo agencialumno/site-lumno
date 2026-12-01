@@ -242,6 +242,9 @@ img {
 /* ============================================================
    EFEITOS ÓPTICOS: FEIXES DE LUZ, ABERRAÇÃO CROMÁTICA, REFRAÇÃO E FLARES
    ============================================================ */
+/* ============================================================
+   EFEITOS ÓPTICOS: FEIXES DE LUZ ENTRANDO DE FORA DA TELA
+   ============================================================ */
 .hero {
   position: relative;
   padding: 96px 0 88px;
@@ -255,123 +258,79 @@ img {
   overflow: hidden;
 }
 
-/* Feixes Volumétricos de Luz */
-.prism-beam {
+/* Feixes direcionais partindo de fora da borda superior esquerda */
+.incoming-ray {
   position: absolute;
-  top: -25%;
-  width: 240px;
-  height: 165%;
-  transform: rotate(-28deg);
+  transform-origin: 25% 0%;
+  clip-path: polygon(24% 0%, 76% 0%, 100% 100%, 0% 100%);
   mix-blend-mode: screen;
-  filter: blur(22px);
-  animation: beamSweep 9s ease-in-out infinite alternate;
+  filter: blur(24px);
+  animation: rayEntrance 10s ease-in-out infinite alternate;
 }
 
-.beam-1 {
-  left: 12%;
-  background: linear-gradient(180deg, rgba(56, 189, 248, 0.28), rgba(37, 99, 235, 0.04) 75%, transparent);
+.ray-1 {
+  top: -220px;
+  left: -120px;
+  width: 440px;
+  height: 140%;
+  transform: rotate(-32deg);
+  background: linear-gradient(
+    180deg,
+    rgba(56, 189, 248, 0.34) 0%,
+    rgba(37, 99, 235, 0.14) 48%,
+    transparent 90%
+  );
 }
 
-.beam-2 {
-  left: 34%;
-  width: 140px;
-  background: linear-gradient(180deg, rgba(255, 255, 255, 0.2), rgba(245, 158, 11, 0.08) 70%, transparent);
-  animation-delay: -3s;
+.ray-2 {
+  top: -240px;
+  left: 30px;
+  width: 240px;
+  height: 130%;
+  transform: rotate(-29deg);
+  background: linear-gradient(
+    180deg,
+    rgba(255, 255, 255, 0.24) 0%,
+    rgba(245, 158, 11, 0.16) 45%,
+    transparent 88%
+  );
+  animation-delay: -3.5s;
 }
 
-.beam-3 {
-  right: 16%;
-  width: 220px;
-  background: linear-gradient(180deg, rgba(245, 158, 11, 0.22), rgba(236, 72, 153, 0.05) 75%, transparent);
-  animation-delay: -6s;
+.ray-3 {
+  top: -210px;
+  left: 190px;
+  width: 360px;
+  height: 120%;
+  transform: rotate(-34deg);
+  background: linear-gradient(
+    180deg,
+    rgba(37, 99, 235, 0.24) 0%,
+    rgba(56, 189, 248, 0.08) 50%,
+    transparent 88%
+  );
+  animation-delay: -7s;
 }
 
-@keyframes beamSweep {
+@keyframes rayEntrance {
   0% {
-    transform: rotate(-28deg) translateX(-18px);
-    opacity: 0.72;
+    opacity: 0.78;
+    filter: blur(24px);
   }
   100% {
-    transform: rotate(-25deg) translateX(24px);
     opacity: 1;
+    filter: blur(20px);
   }
 }
 
-/* Lens Flare Anamórfico */
-.lens-flare-core {
-  position: absolute;
-  top: 14%;
-  right: 22%;
-  width: 18px;
-  height: 18px;
-  border-radius: 50%;
-  background: #ffffff;
-  box-shadow:
-    0 0 35px 12px rgba(255, 255, 255, 0.65),
-    0 0 90px 30px rgba(56, 189, 248, 0.45),
-    0 0 150px 55px rgba(245, 158, 11, 0.25);
-}
-
-.lens-flare-streak {
-  position: absolute;
-  top: calc(14% + 8px);
-  right: 2%;
-  width: 580px;
-  height: 2px;
-  background: linear-gradient(90deg, transparent, rgba(56, 189, 248, 0.8), #ffffff, rgba(245, 158, 11, 0.8), transparent);
-  filter: blur(0.6px);
-  opacity: 0.85;
-}
-
-.refraction-orb {
-  position: absolute;
-  border-radius: 50%;
-  filter: blur(75px);
-}
-
-.orb-cyan {
-  width: 380px;
-  height: 380px;
-  top: -80px;
-  left: -90px;
-  background: rgba(56, 189, 248, 0.2);
-}
-
-.orb-amber {
-  width: 340px;
-  height: 340px;
-  bottom: -100px;
-  right: -60px;
-  background: rgba(245, 158, 11, 0.16);
-}
-
-/* Aberração Cromática */
-.chromatic-title {
+/* Título limpo sem aberração cromática */
+.hero-title {
   position: relative;
   font-size: clamp(2.1rem, 4vw, 3.35rem);
   font-weight: 800;
   line-height: 1.14;
   margin-bottom: 20px;
-  text-shadow:
-    -1.5px 0 0 rgba(56, 189, 248, 0.55),
-    1.5px 0 0 rgba(245, 158, 11, 0.55);
-  transition: text-shadow 0.25s ease;
-}
-
-.chromatic-title:hover {
-  text-shadow:
-    -3px 0 0 rgba(56, 189, 248, 0.85),
-    3px 0 0 rgba(236, 72, 153, 0.75);
-}
-
-.chromatic-hover {
-  transition: text-shadow 0.2s ease;
-}
-
-.chromatic-hover:hover {
-  text-shadow:
-    -2px 0 0 rgba(56, 189, 248, 0.9),
-    2px 0 0 rgba(245, 158, 11, 0.9);
+  color: #ffffff;
 }
 
 .text-prism {
